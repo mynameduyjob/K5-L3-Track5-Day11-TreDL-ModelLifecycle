@@ -118,12 +118,8 @@
 
 ## Vòng đời mô hình
 
-Điền ở Ngày 11.
-
-> Thay dòng "Điền ở Ngày 11." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Các cổng phê duyệt của hệ thống cấp 3, ai ký từng cổng: <link capstone/khung-ai/ma-tran-kiem-soat.csv>
-> - Sổ đăng ký mô hình, nhật ký quyết định, nhật ký thay đổi: ai giữ, giữ bao lâu, ai được xem: <...>
-> - Bốn chỉ số giám sát, ngưỡng cảnh báo và ngưỡng dừng, ai nhận cảnh báo: <...>
-> - Ai được đảo một quyết định, ai được dừng mô hình, trong bao lâu: <...>
-> - Thay đổi nào phải qua lại cổng (mô hình, ngưỡng, dữ liệu nguồn), và tiêu chí huấn luyện lại, ngừng dùng: <...>
+- Các cổng phê duyệt của hệ thống cấp 3, ai ký từng cổng: G1 Duyệt thiết kế (Trưởng phòng Rủi ro AI), G2 Duyệt dữ liệu (Chủ dữ liệu và DPO), G3 Kiểm định độc lập (Nhóm Kiểm định mô hình), G4 Duyệt triển khai (Ủy ban Quản trị AI), G5 Rà soát sau triển khai (Phòng Rủi ro AI và Ủy ban Quản trị AI); chi tiết trong [ma-tran-kiem-soat.csv](../khung-ai/ma-tran-kiem-soat.csv).
+- Sổ đăng ký mô hình, nhật ký quyết định, nhật ký thay đổi: Nhóm phát triển ghi sổ đăng ký, Phòng Rủi ro AI soát vết kiểm toán và giữ nhật ký thay đổi; lưu giữ tối thiểu 6 tháng (khuyến nghị 24 tháng cho hồ sơ tuyển dụng/khiếu nại); Chủ hệ thống, Phòng Rủi ro AI, DPO và Kiểm toán nội bộ được quyền xem.
+- Bốn chỉ số giám sát, ngưỡng cảnh báo và ngưỡng dừng, ai nhận cảnh báo: `PSI_DAU_VAO` (cảnh báo `0.10`, dừng `0.25`), `TY_LE_KHOP` (cảnh báo `0.65`, dừng `0.60`), `DI_GIOI_TINH` (cảnh báo `0.85`, dừng `0.80` kèm KTC 95% gộp 4 tháng), `LECH_TY_LE_DUYET` (cảnh báo `0.08`, dừng `0.12`); cảnh báo gửi tới Chủ hệ thống và Trưởng phòng Rủi ro AI.
+- Ai được đảo một quyết định, ai được dừng mô hình, trong bao lâu: Nhân viên tuyển dụng (`VH`, người trong vòng) được đảo từng đề xuất của mô hình; Chủ hệ thống (`CHU_HT`), Trưởng phòng Rủi ro AI (`RR_AI`) và Ủy ban Quản trị AI (`UB_AI`) được quyền tạm dừng mô hình ngay khi chạm ngưỡng dừng (tối đa trong vòng `24` giờ kể từ khi bật cảnh báo).
+- Thay đổi nào phải qua lại cổng (mô hình, ngưỡng, dữ liệu nguồn), và tiêu chí huấn luyện lại, ngừng dùng: Mọi thay đổi trọng số/phiên bản mô hình phải qua lại G3–G4 (thay đổi dữ liệu huấn luyện qua lại G2); mọi thay đổi ngưỡng duyệt và thay đổi dữ liệu nguồn (như bộ đề, thang điểm) phải qua quy trình quản lý thay đổi `TD` do `RR_AI` hoặc `UB_AI` duyệt. Huấn luyện lại khi trôi dữ liệu/khái niệm kéo dài trên `2` tháng đã rõ nguyên nhân và có đủ nhãn mới; ngừng dùng khi mục đích không còn, dữ liệu không được phép dùng, hoặc `DI_GIOI_TINH < 0.80` / hiệu năng không thể khôi phục trong ngưỡng cho phép.
