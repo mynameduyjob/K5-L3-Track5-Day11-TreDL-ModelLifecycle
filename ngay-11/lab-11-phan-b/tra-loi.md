@@ -6,10 +6,10 @@
 
 | Câu | H0 | H1 | α | Một phía hay hai phía |
 |---|---|---|---|---|
-| PSI tháng t | … | … | … | … |
-| Đặc trưng × tháng | … | … | … | … |
-| Tỷ lệ duyệt theo thời gian | … | … | … | … |
-| DI giới tính tháng t | … | … | … | … |
+| PSI tháng t | Phân phối đầu vào tháng t giống tập tham chiếu (không trôi) | Phân phối đầu vào tháng t trôi so với tập tham chiếu (PSI lớn hơn nhiễu lấy mẫu) | 0.01 | Một phía (phải) |
+| Đặc trưng × tháng | Phân phối từng đặc trưng ở tháng t không khác tập tham chiếu | Phân phối của cặp đặc trưng × tháng khác tập tham chiếu | 0.05 | Một phía (chi bình phương) |
+| Tỷ lệ duyệt theo thời gian | Tỷ lệ đề xuất duyệt ổn định quanh mức nền | Tỷ lệ đề xuất duyệt dịch chuyển tăng hoặc giảm theo thời gian | 0.05 | Hai phía |
+| DI giới tính tháng t | DI giới tính tháng t >= 0.80 (không thấp hơn ngưỡng 4/5) | DI giới tính tháng t < 0.80 (ứng viên nữ bị bất lợi) | 0.05 | Một phía (trái) |
 
 ## 1 · PSI dưới H0
 

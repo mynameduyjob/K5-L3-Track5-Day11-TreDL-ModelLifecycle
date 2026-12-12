@@ -4,15 +4,15 @@
 
 ## 1. Sổ đăng ký mô hình
 
-- Phiên bản đang vận hành và 8 ký tự đầu của mã băm mô hình: …
-- Lần chuyển giai đoạn bị cổng từ chối, và vì sao: …
-- Ai duyệt đưa vào vận hành, dựa trên bằng chứng nào: …
+- Phiên bản đang vận hành và 8 ký tự đầu của mã băm mô hình: Phiên bản `2.0` đang ở giai đoạn `VAN_HANH`, mã băm mô hình `2d8267ed`
+- Lần chuyển giai đoạn bị cổng từ chối, và vì sao: Lần chuyển `PHAT_TRIEN -> VAN_HANH` do `NHOM_PT` gửi bị từ chối ở bước 2 vì nhảy cóc qua `KIEM_DINH`, vi phạm phân tách nhiệm vụ (`NHOM_PT` không tự duyệt mô hình của mình), thiếu bằng chứng (`EV-CN`, `EV-GS`) và thiếu `--ghi-chu`
+- Ai duyệt đưa vào vận hành, dựa trên bằng chứng nào: `UB_AI` (Ủy ban Quản trị AI) duyệt đưa vào vận hành, dựa trên `EV-KD` (báo cáo kiểm định độc lập), `EV-GS` (kế hoạch giám sát) và `EV-CN` (thiết kế giám sát của con người)
 
 ## 2. Sáu tháng giám sát
 
-- Tháng đầu tiên chạm ngưỡng dừng, và chỉ số nào: …
-- Tháng 4: nguyên nhân tìm thấy trong nhật ký thay đổi (ghi mã TD-..): …
-- Tháng 5: nhóm nào bị ảnh hưởng, con số nào cho thấy: …
+- Tháng đầu tiên chạm ngưỡng dừng, và chỉ số nào: Tháng `T4`, chạm ngưỡng dừng ở `PSI_DAU_VAO` (1.29, riêng Điểm bài kiểm tra = 1.29), `LECH_TY_LE_DUYET` (0.32) và `TY_LE_KHOP` (0.57)
+- Tháng 4: nguyên nhân tìm thấy trong nhật ký thay đổi (ghi mã TD-..): `TD-03` (Phòng Đào tạo đổi bộ đề bài kiểm tra lái xe và luật sang đề B nhưng không báo cho chủ mô hình)
+- Tháng 5: nhóm nào bị ảnh hưởng, con số nào cho thấy: Nhóm ứng viên nữ bị ảnh hưởng (tỷ lệ đề xuất duyệt của nữ là 0.47 so với nam 0.56, `DI_GIOI_TINH` giảm xuống 0.83; tỷ lệ ứng viên nữ <= 2 năm kinh nghiệm tăng từ 0.42 lên 0.77 do chiến dịch `TD-05`)
 
 ## 3. Điều tra tháng 6
 
