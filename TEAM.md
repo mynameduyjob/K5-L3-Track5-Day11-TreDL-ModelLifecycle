@@ -2,7 +2,7 @@
 
 - **Tên nhóm**: TreDL
 - **Lớp**:
-- **Nhóm đọc chéo ma trận kiểm soát của chúng tôi**:
+- **Nhóm đọc chéo ma trận kiểm soát của chúng tôi**: tieuvuongquoc
 
 ## Thành viên
 
